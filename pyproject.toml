@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sketch-kit"
+version = "1.0.0"
+description = "Dependency-free Bloom filter, HyperLogLog and Count-Min Sketch (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+sketch-kit = "sketch_kit.cli:main"
